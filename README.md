@@ -1,3 +1,15 @@
+> ⚠️ **This repository has been archived and superseded.**
+>
+> Development has moved to **[vbmobile/AMAUtils](https://github.com/vbmobile/AMAUtils)**.
+>
+> - **New SPM URL:** `https://github.com/vbmobile/AMAUtils`
+> - **Last frozen version here:** `3.0.3`
+> - **Latest version:** see the new repo's [releases page](https://github.com/vbmobile/AMAUtils/releases).
+>
+> Consumers should update their `Package.swift` `.package(url:)` to the new URL. See the new repo's README for migration guidance.
+>
+> ---
+
 # ⚠️ VBUtils - INTERNAL USE ONLY ⚠️
  
 **Important Notice:**
