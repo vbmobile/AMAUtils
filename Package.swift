@@ -11,20 +11,16 @@ let package = Package(
             name: "AMAUtils",
             targets: ["AMAUtilsWrapper"]),
     ],
-    dependencies: [
-        .package(url: "https://github.com/matomo-org/matomo-sdk-ios.git", exact: "7.7.0"),
-    ],
     targets: [
         .binaryTarget(
             name: "AMAUtils",
-            url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMAUtils/AMAUtils-3.0.4.zip",
-            checksum: "f5795ceada11d4b1fc38c237be287d3385af726274a93b2c29fc5025b96f7e8d"
+            url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMAUtils/AMAUtils-3.0.5.zip",
+            checksum: "7079b910c3c96847f720ed6bd360a823c2dd3a63dd0d088cb8dde5896fbfdc0c"
         ),
         .target(
             name: "AMAUtilsWrapper",
             dependencies: [
                 .target(name: "AMAUtils"),
-                .product(name: "MatomoTracker", package: "matomo-sdk-ios"),
             ],
             path: "Sources",
             sources: ["dummy.swift"]
