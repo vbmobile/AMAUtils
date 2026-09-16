@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AMAUtils",
-            url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMAUtils/AMAUtils-3.0.7.zip",
-            checksum: "d60d50e35d6d6c1077699b3329d916f2b078403b88712b664debe442005df747"
+            url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMAUtils/AMAUtils-3.0.8.zip",
+            checksum: "aee5d9256acad2adfcf76b334f3eb4aa6e97125ca0f41714ea0142d788235e5f"
         ),
         .target(
             name: "AMAUtilsWrapper",
