@@ -11,6 +11,9 @@ let package = Package(
             name: "AMAUtils",
             targets: ["AMAUtilsWrapper"]),
     ],
+    dependencies: [
+        .package(url: "https://github.com/vbmobile/AMANetworkClient", .upToNextMinor(from: "7.0.4"))
+    ],
     targets: [
         .binaryTarget(
             name: "AMAUtils",
@@ -21,6 +24,7 @@ let package = Package(
             name: "AMAUtilsWrapper",
             dependencies: [
                 .target(name: "AMAUtils"),
+                .product(name: "AMANetworkClient", package: "AMANetworkClient"),
             ],
             path: "Sources",
             sources: ["dummy.swift"]
